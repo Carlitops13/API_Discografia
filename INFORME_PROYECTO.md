@@ -536,4 +536,3 @@ server.port=8082
 
 **Documento generado:** 25 de enero de 2026  
 **Estado:** Completo ✓
-
